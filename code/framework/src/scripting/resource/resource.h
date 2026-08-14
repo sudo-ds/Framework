@@ -99,6 +99,9 @@ namespace Framework::Scripting {
         bool HasExport(std::string_view exportName) const;
         bool DependsOn(std::string_view resourceName) const;
 
+        // True only if every declaration of this dependency is marked optional.
+        bool IsOptionalDependency(std::string_view resourceName) const;
+
         /**
          * Get the server entry point script path.
          */
